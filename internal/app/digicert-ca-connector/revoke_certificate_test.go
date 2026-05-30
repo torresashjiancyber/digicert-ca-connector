@@ -3,7 +3,7 @@ package digicert_ca_connector
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/golang/mock/gomock"
+	"go.uber.org/mock/gomock"
 	"github.com/labstack/echo/v4"
 	"github.com/stretchr/testify/require"
 	"github.com/venafi/digicert-ca-connector/internal/app/digicert-ca-connector/mocks"

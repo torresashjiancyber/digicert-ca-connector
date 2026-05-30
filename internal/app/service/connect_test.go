@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/go-resty/resty/v2"
-	"github.com/golang/mock/gomock"
+	"go.uber.org/mock/gomock"
 	"github.com/jarcoal/httpmock"
 	"github.com/stretchr/testify/require"
 
